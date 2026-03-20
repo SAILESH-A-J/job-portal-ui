@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="icon.png" />
+
+    <title>Job Portal UI</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">JobPortal</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="container">
+        <h1>Find Your Dream Job</h1>
+
+        <p>Search from thousands of job opportunities</p>
+
+        <div class="search-box mt-4 d-flex">
+          <input
+            type="text"
+            id="searchInput"
+            class="form-control"
+            placeholder="Search jobs..."
+          />
+
+          <button class="btn btn-primary ms-2" onclick="searchJobs()">
+            Search
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOB LIST -->
+
+    <section class="job-section">
+      <div class="container">
+        <div class="row g-4" id="jobList">
+          <!-- JOB 1 -->
+
+          <div class="col-md-4 job-item">
+            <div class="job-card">
+              <h5 class="job-title">Frontend Developer</h5>
+
+              <p class="company">Tech Solutions</p>
+
+              <p class="location">Chennai, India</p>
+
+              <button class="btn btn-success apply-btn">Apply Now</button>
+            </div>
+          </div>
+
+          <!-- JOB 2 -->
+
+          <div class="col-md-4 job-item">
+            <div class="job-card">
+              <h5 class="job-title">React Developer</h5>
+
+              <p class="company">Innovate Labs</p>
+
+              <p class="location">Bangalore, India</p>
+
+              <button class="btn btn-success apply-btn">Apply Now</button>
+            </div>
+          </div>
+
+          <!-- JOB 3 -->
+
+          <div class="col-md-4 job-item">
+            <div class="job-card">
+              <h5 class="job-title">UI Developer</h5>
+
+              <p class="company">WebCraft</p>
+
+              <p class="location">Hyderabad, India</p>
+
+              <button class="btn btn-success apply-btn">Apply Now</button>
+            </div>
+          </div>
+
+          <!-- JOB 4 -->
+
+          <div class="col-md-4 job-item">
+            <div class="job-card">
+              <h5 class="job-title">JavaScript Developer</h5>
+
+              <p class="company">NextGen Tech</p>
+
+              <p class="location">Pune, India</p>
+
+              <button class="btn btn-success apply-btn">Apply Now</button>
+            </div>
+          </div>
+
+          <!-- JOB 5 -->
+
+          <div class="col-md-4 job-item">
+            <div class="job-card">
+              <h5 class="job-title">Web Developer</h5>
+
+              <p class="company">CodeWorks</p>
+
+              <p class="location">Remote</p>
+
+              <button class="btn btn-success apply-btn">Apply Now</button>
+            </div>
+          </div>
+
+          <!-- JOB 6 -->
+
+          <div class="col-md-4 job-item">
+            <div class="job-card">
+              <h5 class="job-title">Frontend Engineer</h5>
+
+              <p class="company">Pixel Studio</p>
+
+              <p class="location">Mumbai, India</p>
+
+              <button class="btn btn-success apply-btn">Apply Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <p>© 2026 JobPortalz UI | Frontend Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
